@@ -52,3 +52,4 @@ Decalgroup Bullet
 	BulletDecal10 1
 }
 Generator NailFlechette Bullet
+Generator BloodDrop BloodSmear
